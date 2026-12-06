@@ -17,7 +17,7 @@
     "page": 149,
     "type": "hermetic",
     "impact": {
-      "value": "minor"
+      "value": "major"
     },
     "indexKey": "unstructured-caster",
     "review_status": "reviewed",

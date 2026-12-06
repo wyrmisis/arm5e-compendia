@@ -1,9 +1,9 @@
 {
   "name": "Supernatural",
   "sorting": "a",
-  "folder": "sjhpcdi213ctPMQM",
+  "folder": null,
   "type": "Item",
-  "color": "#274a2c",
+  "color": "#31733a",
   "flags": {},
   "_stats": {
     "systemId": "arm5e",

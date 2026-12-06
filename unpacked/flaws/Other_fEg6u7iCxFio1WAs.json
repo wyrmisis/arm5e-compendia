@@ -1,12 +1,12 @@
 {
   "name": "Other",
   "sorting": "a",
-  "folder": "kfQopIXj9NRdzVdl",
+  "folder": null,
   "type": "Item",
   "_id": "fEg6u7iCxFio1WAs",
   "description": "",
-  "sort": 0,
-  "color": "#803741",
+  "sort": 800000,
+  "color": "#b03a4a",
   "flags": {},
   "_stats": {
     "compendiumSource": null,

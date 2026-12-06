@@ -1,12 +1,12 @@
 {
   "name": "Alternate Arts",
   "sorting": "a",
-  "folder": "sjhpcdi213ctPMQM",
+  "folder": null,
   "type": "Item",
   "_id": "rRQotmsA6p3Clqr5",
   "description": "",
   "sort": 0,
-  "color": "#274a2c",
+  "color": "#31733a",
   "flags": {},
   "_stats": {
     "compendiumSource": null,

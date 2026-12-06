@@ -1,9 +1,9 @@
 {
   "name": "General",
   "sorting": "a",
-  "folder": "EAYe4JywSLINVTVB",
+  "folder": null,
   "type": "Item",
-  "color": "#5c366b",
+  "color": "#7d3c98",
   "flags": {},
   "_stats": {
     "compendiumSource": null,

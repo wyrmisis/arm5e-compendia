@@ -1,12 +1,12 @@
 {
   "name": "Heroic",
   "sorting": "a",
-  "folder": "sqvQYidDrCfNeecS",
+  "folder": null,
   "type": "Item",
   "_id": "fHPmf1RQkdtbsXrS",
   "description": "",
-  "sort": 0,
-  "color": "#803741",
+  "sort": 700000,
+  "color": "#b03a4a",
   "flags": {},
   "_stats": {
     "compendiumSource": null,

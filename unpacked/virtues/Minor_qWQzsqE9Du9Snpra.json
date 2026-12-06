@@ -1,0 +1,23 @@
+{
+  "name": "Minor",
+  "sorting": "a",
+  "folder": "eCAbh566qMF3sg2g",
+  "type": "Item",
+  "_id": "qWQzsqE9Du9Snpra",
+  "description": "",
+  "sort": 0,
+  "color": "#5c366b",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "arm5e",
+    "systemVersion": "3.0.1.23",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!qWQzsqE9Du9Snpra"
+}
